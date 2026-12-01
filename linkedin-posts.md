@@ -203,6 +203,7 @@ Link in the first comment.
 **First comment**
 
 The full post: https://vashonsoftware.com/blog/great-depression-is-not-a-diagnosis/
+Try it: https://gedcomtools.com
 The code (open source, beta): https://github.com/VashonSoftware-com/gedcom-privacy-guard
 Part 1, on the review-first design: https://vashonsoftware.com/blog/never-auto-delete-always-auto-flag/
 
@@ -235,6 +236,7 @@ Link in the first comment.
 **First comment**
 
 The full post: https://vashonsoftware.com/blog/fix-it-at-the-source/
+Try it: https://gedcomtools.com
 The code (open source, beta): https://github.com/VashonSoftware-com/gedcom-privacy-guard
 
 ---
