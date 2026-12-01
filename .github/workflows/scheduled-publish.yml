@@ -7,9 +7,13 @@ name: Scheduled publish
 
 on:
   schedule:
-    # GitHub often starts scheduled runs 4-7 hours late, so start early enough
-    # that a late run still finishes before the morning.
-    - cron: '0 9 * * *' # 09:00 UTC = 01:00 Pacific (02:00 in summer)
+    # GitHub starts scheduled runs late: Nov 2026 runs began 7.5-13 hours after
+    # the cron time (the 09:00 UTC run published at 08:30-13:45 Pacific). A pubDate
+    # counts from 00:00 UTC (16:00 Pacific the day before), so a 02:17 UTC run that
+    # starts on time publishes that evening; a typically late one lands overnight.
+    # Off-hour minutes avoid GitHub's top-of-hour congestion. 09:17 is a backup.
+    - cron: '17 2 * * *' # 02:17 UTC = 18:17 Pacific the day before (19:17 in summer)
+    - cron: '17 9 * * *' # backup
   workflow_dispatch:
 
 jobs:
