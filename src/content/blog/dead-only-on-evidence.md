@@ -141,7 +141,8 @@ page's text or in the public search index.
 
 ## One rules file, two tools
 
-I'm also building [GEDCOM Privacy Guard](https://github.com/VashonSoftware-com/gedcom-privacy-guard), a scanner
+I'm also building [GEDCOM Privacy Guard](https://github.com/VashonSoftware-com/gedcom-privacy-guard)
+(try it at [gedcomtools.com](https://gedcomtools.com)), a scanner
 that flags sensitive notes in a GEDCOM file before you share it. It needs the same answer to
 "who is alive?". Rather than let the two drift apart, the rules and their reasons live in one
 document in that repo, and both tools follow it. A change goes into that document first, then

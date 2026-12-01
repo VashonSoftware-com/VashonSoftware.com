@@ -7,7 +7,7 @@ tags: ["architecture", "privacy", "genealogy", "adr", "gedcom-privacy-guard"]
 series: { name: "A privacy tool that refuses to decide for you", part: 3 }
 ---
 
-GEDCOM Privacy Guard scans a family-tree export (a GEDCOM file) for notes that shouldn't be
+[GEDCOM Privacy Guard](https://gedcomtools.com) scans a family-tree export (a GEDCOM file) for notes that shouldn't be
 shared: a living cousin's diagnosis, an arrest, a rumor written down as fact. It lists every
 hit for a person to review, then writes a cleaned copy. The tool reads any GEDCOM, but it
 started with Legacy Family Tree, a free Windows desktop program where many genealogists keep
@@ -119,7 +119,8 @@ rejected, with the reason, so nobody builds it by accident later. Then make your
 footprint as small as you can: change only what the person approved, and leave the rest
 exactly as you found it.
 
-The code is at [github.com/VashonSoftware-com/gedcom-privacy-guard](https://github.com/VashonSoftware-com/gedcom-privacy-guard),
+Try it at [gedcomtools.com](https://gedcomtools.com). The code is at
+[github.com/VashonSoftware-com/gedcom-privacy-guard](https://github.com/VashonSoftware-com/gedcom-privacy-guard),
 MIT-licensed, and in beta.
 
 ---

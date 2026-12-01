@@ -7,7 +7,7 @@ tags: ["architecture", "privacy", "genealogy", "python", "adr", "gedcom-privacy-
 series: { name: "A privacy tool that refuses to decide for you", part: 1 }
 ---
 
-GEDCOM Privacy Guard scans a family-tree export (a GEDCOM file) for notes that shouldn't be
+[GEDCOM Privacy Guard](https://gedcomtools.com) scans a family-tree export (a GEDCOM file) for notes that shouldn't be
 shared: a living cousin's diagnosis, an arrest, a rumor written down as fact. Genealogists
 upload these files to FamilySearch, Ancestry and family websites, and the notes go along
 with everything else unless someone reads every one first.
@@ -140,7 +140,8 @@ Use the screen people already have when it's good enough, then defend it like an
 input. And when the safety promise is the product, don't publish the promise until the code
 enforces it and a test proves it.
 
-The code is at [github.com/VashonSoftware-com/gedcom-privacy-guard](https://github.com/VashonSoftware-com/gedcom-privacy-guard),
+Try it at [gedcomtools.com](https://gedcomtools.com). The code is at
+[github.com/VashonSoftware-com/gedcom-privacy-guard](https://github.com/VashonSoftware-com/gedcom-privacy-guard),
 MIT-licensed, and in beta. Testers with exports from programs other than Legacy are especially
 welcome.
 

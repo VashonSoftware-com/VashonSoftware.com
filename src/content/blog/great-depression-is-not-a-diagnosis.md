@@ -7,7 +7,7 @@ tags: ["architecture", "privacy", "genealogy", "python", "gedcom-privacy-guard"]
 series: { name: "A privacy tool that refuses to decide for you", part: 2 }
 ---
 
-GEDCOM Privacy Guard is a small open-source tool I'm building for genealogists. Before you
+[GEDCOM Privacy Guard](https://gedcomtools.com) is a small open-source tool I'm building for genealogists. Before you
 share a family tree (with Ancestry, a cousin, a family website), it reads the GEDCOM export
 and flags text that shouldn't necessarily go along with it: mental illness, addiction, arrests, rumors,
 phone numbers. That kind of thing ends up in the free-text notes of a tree that's been
@@ -134,7 +134,8 @@ beats a cleverer one without it. Make the wrong answers cheap to dismiss, never 
 guessing, and when you add the clever scanner, put its answers next to the simple ones, not in
 place of them.
 
-The code is at [github.com/VashonSoftware-com/gedcom-privacy-guard](https://github.com/VashonSoftware-com/gedcom-privacy-guard),
+Try it at [gedcomtools.com](https://gedcomtools.com). The code is at
+[github.com/VashonSoftware-com/gedcom-privacy-guard](https://github.com/VashonSoftware-com/gedcom-privacy-guard),
 MIT-licensed, and in beta.
 
 ---
