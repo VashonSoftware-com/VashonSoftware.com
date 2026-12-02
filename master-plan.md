@@ -53,6 +53,20 @@ roles *and* a clear path for local small business work.
 | Photo on About page | `public/` + about.astro | need a headshot |
 | Testimonials (if available) | About or Home | ask former clients |
 
+### New service page — Website rescue (added 2026-12-01)
+
+Rebuild a lost website from Internet Archive copies, as already done for several
+disaster-relief (VOAD) sites. Wider audiences: families who want a late parent's site
+back; small non-profits and businesses whose host or builder vanished; small shops that
+lost a Google Workspace account (and its site or mail) mid-migration.
+
+| Task | File | Notes |
+|---|---|---|
+| Service page, SEO-first | `src/pages/website-rescue.astro` (new) | search phrases: "recover lost website", "restore website from archive", "get old website back" |
+| Link it from Websites and Home | `src/pages/websites/index.astro`, `src/pages/index.astro` | |
+| One worked example (with permission) | service page | before/after of a rebuilt site |
+| Own domain too? | — | decision tracked in domainManagement roadmap |
+
 ### Open decisions
 - [ ] Photo — do you have a current headshot?
 - [ ] Tone — "I" on About page, "we" elsewhere, or fully personal throughout?
