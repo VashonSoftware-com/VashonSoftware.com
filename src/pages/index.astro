@@ -109,7 +109,8 @@ const localProjects = [
       <div class="mt-8 space-y-8">
         {
           testimonials.map((t) => (
-            <figure class="max-w-3xl rounded-lg border bg-card p-6 md:p-8">
+            <figure class="rounded-lg border bg-card p-6 md:p-8 md:grid md:grid-cols-[1fr_16rem] md:gap-10 md:items-start">
+              <div>
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 class="h-8 w-8 text-primary/40"
@@ -126,6 +127,28 @@ const localProjects = [
                 <span class="font-semibold">{t.author}</span>
                 {t.context && <span class="text-muted-foreground"> · {t.context}</span>}
               </figcaption>
+              </div>
+              {t.site && (
+                <a
+                  href={t.site.url}
+                  target="_blank"
+                  rel="noopener"
+                  class="group mt-6 block md:mt-0"
+                >
+                  <img
+                    src={`/images/clients/${t.site.slug}.webp`}
+                    alt={`Screenshot of ${t.site.label}, a site John built for ${t.author}`}
+                    width="640"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                    class="w-full rounded-md border shadow-sm transition-shadow group-hover:shadow-md"
+                  />
+                  <span class="mt-2 block text-center text-xs text-muted-foreground group-hover:text-primary">
+                    {t.site.label} ↗
+                  </span>
+                </a>
+              )}
             </figure>
           ))
         }

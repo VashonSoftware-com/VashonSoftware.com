@@ -1,0 +1,38 @@
+---
+// One short client pull-quote for a page, from src/data/testimonials.ts. Quiet by design:
+// no stars or carousel; one per page at most. Renders nothing if no excerpt fits the page.
+import { pullQuoteFor, type ExcerptPlace } from '@/data/testimonials';
+
+interface Props {
+  place: ExcerptPlace;
+  class?: string;
+}
+const { place, class: className } = Astro.props;
+const q = pullQuoteFor(place);
+---
+
+{
+  q && (
+    <figure class:list={['max-w-2xl border-l-2 border-primary/50 pl-5', className]}>
+      <blockquote class="text-lg italic leading-relaxed text-foreground">
+        <p>“{q.quote}”</p>
+      </blockquote>
+      <figcaption class="mt-2 text-sm text-muted-foreground">
+        — <span class="font-medium text-foreground">{q.author}</span>
+        {q.site && (
+          <>
+            {' · '}
+            <a
+              href={q.site.url}
+              target="_blank"
+              rel="noopener"
+              class="underline underline-offset-4 hover:text-primary"
+            >
+              {q.site.label}
+            </a>
+          </>
+        )}
+      </figcaption>
+    </figure>
+  )
+}

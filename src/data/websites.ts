@@ -373,7 +373,12 @@ export const clientComments: { quote: string; name: string; wide?: boolean; star
     quote: 'Mahalo for all your work!! The site looks and works great, such an improvement!',
     name: 'Patrick Thompson',
   },
-  { quote: 'You have done sooo much – it’s amazing!!', name: 'Wendra' },
+  {
+    // Excerpt of Wendra's testimonial email, 2026-12-02; full text in src/data/testimonials.ts.
+    quote:
+      'His work is consistently beautiful, thoughtful, and expertly executed. If I could give him a thousand stars, I would!',
+    name: 'Wendra Lynne',
+  },
 ];
 
 export const healthCheck = [

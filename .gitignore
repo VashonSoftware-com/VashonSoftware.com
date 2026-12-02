@@ -28,3 +28,6 @@ npm-debug.log*
 
 # TypeScript
 *.tsbuildinfo
+
+# Scratch (scripts/shoot-sites.mjs etc.)
+.tmp/
