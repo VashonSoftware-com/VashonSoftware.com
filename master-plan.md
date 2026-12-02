@@ -51,7 +51,7 @@ roles *and* a clear path for local small business work.
 |---|---|---|
 | Meta descriptions | all pages | SEO |
 | Photo on About page | `public/` + about.astro | need a headshot |
-| Testimonials (if available) | About or Home | ask former clients |
+| Testimonials | Home (`src/data/testimonials.ts`) | first one added 2026-12-02 (Wendra Lynne); add more as they come |
 
 ### New service page — Website rescue (added 2026-12-01)
 
@@ -71,7 +71,7 @@ lost a Google Workspace account (and its site or mail) mid-migration.
 ### Open decisions
 - [ ] Photo — do you have a current headshot?
 - [ ] Tone — "I" on About page, "we" elsewhere, or fully personal throughout?
-- [ ] Testimonials — any clients you could ask?
+- [x] Testimonials — Wendra Lynne's added to Home 2026-12-02; ask other clients for more
 - [ ] Rate language — "island rates" / "economical" or something else?
 
 ---
