@@ -56,13 +56,21 @@ import { included, options } from '@/data/websites';
             <div class="rounded-lg border bg-card p-6">
               <h3 class="font-semibold text-lg mb-4">{group.title}</h3>
               <ul class="space-y-3 text-sm text-muted-foreground leading-relaxed">
-                {group.items.map(([name, desc]) => (
+                {group.items.map(([name, desc, href]) => (
                   <li>
                     <span class="font-medium text-foreground">
                       {name}
                       {desc ? '.' : ''}
                     </span>
                     {desc && ` ${desc}`}
+                    {href && (
+                      <>
+                        {' '}
+                        <a href={href} class="text-primary underline underline-offset-4">
+                          More about {name.toLowerCase()}
+                        </a>
+                      </>
+                    )}
                   </li>
                 ))}
               </ul>

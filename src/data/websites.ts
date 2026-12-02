@@ -284,6 +284,7 @@ export const options = [
       [
         'Rescuing a lost site',
         'Rebuilding from the Internet Archive when the old host or login is gone.',
+        '/websites/rescue',
       ],
     ],
   },

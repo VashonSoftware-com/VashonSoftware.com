@@ -1,0 +1,178 @@
+---
+// Website rescue: rebuild a lost site from Internet Archive copies.
+// Deliberately low-key (John, 2026-12-02): cheap DIY tools exist, so this page points
+// people to them first and explains when a done-for-you rebuild is worth it.
+// Linked only from the "Rescuing a lost site" option on /websites/included; not in nav.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import PullQuote from '@/components/PullQuote.astro';
+import TalkToJohn from '@/components/TalkToJohn.astro';
+
+const situations = [
+  'The host or site builder shut down, or the account lapsed and the site was deleted.',
+  'Nobody has the login any more, or the volunteer who ran it has moved on.',
+  'A parent or relative has passed, and the family wants their site back, or kept as a memorial.',
+  'A move between services went wrong, and the site or mail was lost on the way.',
+];
+
+const diyGaps = [
+  [
+    'Links and pictures break',
+    'Archived pages often point back to the old address, and some images were never saved.',
+  ],
+  ['Forms and search stop working', 'The Archive keeps the page, not the code behind it.'],
+  [
+    'It still needs a home',
+    'A folder of files isn’t a website until it’s hosted and your domain points to it.',
+  ],
+  [
+    'The domain and email may be stuck',
+    'With the old company, the old login, or someone who has since left.',
+  ],
+];
+
+const rescueSteps = [
+  [
+    'Recover',
+    'I pull every page and picture the Archive kept, from the best copy of each, and note what’s missing.',
+  ],
+  [
+    'Rebuild',
+    'A clean, fast site that looks like the original (or freshened up, if you’d like), with links, menus and pictures working.',
+  ],
+  [
+    'Reconnect',
+    'Your domain, registered in your name; email at your domain if you need it; contact forms that reach you.',
+  ],
+  [
+    'Keep it',
+    'You own the site and its full history. Host it with me or anywhere you like, so it doesn’t vanish again.',
+  ],
+];
+---
+
+<BaseLayout
+  title="Website rescue: get a lost website back"
+  description="Recover a lost website from Internet Archive copies and rebuild it as a working site on your own domain. Check for free first; I'll rebuild it if the do-it-yourself route falls short."
+>
+  <PageHeader
+    title="Get a lost website back"
+    crumbs={[{ label: 'Websites', href: '/websites' }, { label: 'Website rescue' }]}
+  >
+    If a website has vanished, the Internet Archive may still have copies of it. Often enough
+    survives to bring the site back.
+  </PageHeader>
+
+  <!-- When it happens -->
+  <section class="py-12 border-t">
+    <div class="container max-w-5xl mx-auto px-4">
+      <div class="max-w-2xl">
+        <h2 class="section-title">How sites get lost</h2>
+        <ul class="mt-6 space-y-3 text-muted-foreground leading-relaxed">
+          {
+            situations.map((s) => (
+              <li class="flex items-start gap-2">
+                <span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-primary/60" aria-hidden="true" />
+                <span>{s}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Check yourself first -->
+  <section class="py-12 border-t bg-muted/20">
+    <div class="container max-w-5xl mx-auto px-4">
+      <div class="max-w-2xl space-y-4 text-muted-foreground leading-relaxed">
+        <h2 class="section-title text-foreground">Check for yourself first: it’s free</h2>
+        <p>
+          Open the
+          <a
+            href="https://web.archive.org/"
+            target="_blank"
+            rel="noopener"
+            class="text-primary underline underline-offset-4">Wayback Machine</a
+          >, type in the site’s address, and look at the calendar. Each dot is a day the Archive saved
+          a copy. If you can click around the old site there, it can most likely be rebuilt.
+        </p>
+        <p>
+          If all you need is a copy of the files, there are inexpensive online tools that download a
+          site from the Archive as a ZIP file for about the price of lunch. For some people that’s
+          all it takes, and I’d suggest trying one.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Where DIY falls short -->
+  <section class="py-12 border-t">
+    <div class="container max-w-5xl mx-auto px-4">
+      <h2 class="section-title">When you’d want a hand</h2>
+      <p class="mt-2 max-w-2xl text-muted-foreground">
+        A downloaded copy is a starting point, not a working website. The usual snags:
+      </p>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2">
+        {
+          diyGaps.map(([title, text]) => (
+            <div class="rounded-lg border bg-card p-5">
+              <p class="font-semibold text-sm">{title}</p>
+              <p class="mt-1 text-sm text-muted-foreground leading-relaxed">{text}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- What I do -->
+  <section class="py-12 border-t bg-muted/20">
+    <div class="container max-w-5xl mx-auto px-4">
+      <h2 class="section-title">What I do</h2>
+      <ol class="mt-8 grid gap-6 md:grid-cols-2">
+        {
+          rescueSteps.map(([title, text], i) => (
+            <li class="flex gap-4">
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border text-sm font-semibold text-primary">
+                {i + 1}
+              </span>
+              <div>
+                <p class="font-semibold">{title}</p>
+                <p class="mt-1 text-sm text-muted-foreground leading-relaxed">{text}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="mt-10 max-w-2xl text-muted-foreground leading-relaxed">
+        I’ve rebuilt several disaster-relief coalition sites this way, after their old hosting
+        disappeared.
+      </p>
+      <PullQuote place="rescue" class="mt-8" />
+    </div>
+  </section>
+
+  <!-- Limits -->
+  <section class="py-12 border-t">
+    <div class="container max-w-5xl mx-auto px-4">
+      <div class="max-w-2xl space-y-4 text-muted-foreground leading-relaxed">
+        <h2 class="section-title text-foreground">What can’t come back</h2>
+        <p>
+          The Archive saves what a visitor could see. Pages behind a login, online store checkouts,
+          and anything it never visited aren’t there. Large photo galleries and videos are often
+          incomplete.
+        </p>
+        <p>
+          Before you decide anything, I’ll look at what the Archive holds for your site and tell you
+          plainly what can be recovered and what it would take. The look is free.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <TalkToJohn
+    title="Lost a site?"
+    text="Send me the old address and anything you remember about it. I'll check what the Archive kept and reply within one business day."
+  />
+</BaseLayout>
