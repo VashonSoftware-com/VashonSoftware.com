@@ -1,5 +1,5 @@
 # GENERATED: do not edit. Each domain gets a page at /domains/<domain>/.
-# Source of truth: D:\Projects\domainManagement\Claude\domain-uses.csv
+# Source of truth: d:\Projects\domainManagement\Claude\domain-uses.csv
 # Regenerate there with: python cf.py export-parked
 1foc.us
 213log.com
@@ -35,6 +35,7 @@ greenwidgets.org
 healthreportcard.org
 healthyvashon.com
 healthyvashon.org
+humouro.us
 jahnty.com
 johncornelison.net
 leftonvashon.com
