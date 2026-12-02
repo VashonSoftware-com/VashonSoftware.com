@@ -62,6 +62,7 @@ lost a Google Workspace account (and its site or mail) mid-migration.
 
 | Task | File | Notes |
 |---|---|---|
+| Competitor review (do first) | — | waybackrestore.com ($29+), restoremywebsite.com ($19 ZIP), recoverlostwebsite.com, Archivarix: find the gap (done-for-you, hosted, mail too) |
 | Service page, SEO-first | `src/pages/website-rescue.astro` (new) | search phrases: "recover lost website", "restore website from archive", "get old website back" |
 | Link it from Websites and Home | `src/pages/websites/index.astro`, `src/pages/index.astro` | |
 | One worked example (with permission) | service page | before/after of a rebuilt site |
