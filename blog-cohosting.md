@@ -138,8 +138,8 @@ VS goes live 2026-11-03 (deploy hook secret is set). CC status:
 | B2 Dead only on evidence | CC | VS | CC | approved; VS 2026-11-24 (after C2, which it links to); CC copy drafted (v0.2.43; C2 link points to VS for now) |
 | B4 Make the build refuse to leak | CC | VS | CC | not started |
 | C1 Never auto-delete, always auto-flag | GPG | VS | CC | VS live 2026-11-17; CC copy live 2026-11-17 (v0.2.54, John: "crosspost") |
-| C2 The Great Depression is not a diagnosis | GPG | VS | CC | approved; VS 2026-12-01; CC copy to add |
-| C3 Fix it at the source | GPG | VS | CC | approved; VS 2026-12-01; CC copy to add |
+| C2 The Great Depression is not a diagnosis | GPG | VS | CC | VS live 2026-12-01; CC copy live 2026-12-07 (v0.2.95; credit line left out) |
+| C3 Fix it at the source | GPG | VS | CC | VS 2026-12-08; CC copy live 2026-12-07 evening Pacific (v0.2.95; same UTC date) |
 | C4 One engine, two front doors | GPG | VS | CC? | drafted 2026-11-26 (`one-engine-two-front-doors.md`, `draft: true`, date TBD: series D runs 12-22 to 01-19); LinkedIn text in `linkedin-posts.md`; John to read in `dev` |
 | Check your family tree before you share it (gedcomtools.com launch, for genealogists) | GPG | CC | — | drafted 2026-11-26 in CC's `src/content/blog/check-your-tree-before-you-share-it.md`, `draft: true`, pubDate 12-01 tentative; Facebook text at the end of `linkedin-posts.md`; John to read in `dev` |
 | What your family tree notes say about the living | GPG | CC | — | CC blog ready: GPG may draft |
