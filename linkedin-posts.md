@@ -338,3 +338,21 @@ It's a beta, tested mostly on Legacy exports so far. If you use RootsMagic, Fami
 https://gedcomtools.com
 
 More about it: https://cornelisons.com/blog/check-your-tree-before-you-share-it/
+
+## Facebook · Pittsburgh box · goes with cornelisons.com/blog/what-a-box-in-pittsburgh-told-us
+
+Drafted 2026-12-08. For John's page, family, and Pittsburgh / Lambie / Sioussat genealogy groups. Post after the Cornelisons.com post is live.
+
+One box at the Heinz History Center in Pittsburgh filled in a whole branch of our family.
+
+The library's staff copied 23 typed pages of Lambie family history for us (Brown-Lambie Family Papers, MSS 892), and we've spent a month checking every claim. What came out of it:
+
+• William Lambie, age 13, landing in New York in July 1829 on the barque Broke, after sailing from Greenock
+• His apprenticeship as an ornamental stonecutter at 15, and the indenture that survives
+• A daughter, Laura, missing from every family account. She died at eight months on New Year's Day 1858, and the Allegheny Cemetery plot plan brought her back
+• A son who ran for mayor of Pittsburgh in 1893 (and lost)
+• "French John" Sioussat, Dolley Madison's doorkeeper, in a little brick house on New York Avenue
+
+A few leads are still open: the Broke's passenger list, the Allegheny Cemetery interment cards, and the church in Washington where William and Aimée married in 1841. If you can get to any of them, I'd love to hear what you find.
+
+https://cornelisons.com/blog/what-a-box-in-pittsburgh-told-us/
