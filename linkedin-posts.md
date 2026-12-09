@@ -174,6 +174,7 @@ Part 1, on why I built the site: https://vashonsoftware.com/blog/stories-not-ped
 ## C2 · Tue 2026-12-01 · The Great Depression is not a diagnosis
 
 ✅ **Posted 2026-12-01:** https://lnkd.in/p/gFaKn9gY · reach check in Outlook 2026-12-08 08:00
+**Reach (export to 2026-12-09):** 88 impressions (#15 of the year), 1 engagement, 0 LinkedIn visits to vashonsoftware.com.
 
 **Body** (~345 words)
 
