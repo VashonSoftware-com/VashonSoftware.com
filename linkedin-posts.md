@@ -213,6 +213,8 @@ Part 1, on the review-first design: https://vashonsoftware.com/blog/never-auto-d
 
 ## C3 · Tue 2026-12-08 · Fix it at the source
 
+✅ **Posted 2026-12-08:** https://lnkd.in/p/gs9S2VV2 · reach check in Outlook 2026-12-15 08:00
+
 **Body** (~330 words)
 
 The most useful thing my privacy tool does is tell you where to fix something, rather than fix it.
