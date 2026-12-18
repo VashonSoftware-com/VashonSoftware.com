@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  .abs, .box { position: absolute; }
+  .colhead { position: absolute; font-size: 20px; font-weight: 700; }
+  .bad { color: var(--red); } .good { color: var(--green); }
+  .note { position: absolute; font-size: 17px; color: var(--muted); }
+</style></head><body>
+<div class="kicker">Architecture by the numbers <span class="dot">•</span> RangerTrak <span class="dot">•</span> Part 3</div>
+<h1>The second form <em>that copied the first</em></h1>
+<div class="colhead bad" style="left:56px; top:182px">Before: the same save step, twice</div>
+<div class="colhead good" style="left:644px; top:182px">After: one pure function</div>
+<div class="box r" style="left:56px; top:226px; width:500px;"><b>EntryComponent</b> <span class="mono" style="font-size:16px">mergedFormValue()</span><small class="mono" style="font-size:15px; line-height:1.5">...(team ? { team } : {}),<br>...(to.tactical ? { toTactical } : {}),<br>...(to.callsign ? { toCallsign } : {}),</small></div>
+<div class="box r" style="left:56px; top:380px; width:500px;"><b>EntryQuickSaveService</b> <span class="mono" style="font-size:16px">save()</span><small class="mono" style="font-size:15px; line-height:1.5">...(team ? { team } : {}),<br>...(to.tactical ? { toTactical } : {}),<br>...(to.callsign ? { toCallsign } : {}),</small></div>
+<div class="abs divider" style="left:598px; top:186px; width:2px; height:370px; background:var(--line)"></div>
+<div class="box" style="left:644px; top:226px; width:232px;text-align:center">Full form</div>
+<div class="box" style="left:912px; top:226px; width:232px;text-align:center">Quick layouts</div>
+<svg class="wires" width="1200" height="630"><g stroke="#17572b" stroke-width="3" fill="none"><path d="M760 282 L760 352"/><path d="M1028 282 L1028 352"/></g><g fill="#17572b"><path d="M753 350 h14 l-7 14z"/><path d="M1021 350 h14 l-7 14z"/></g></svg>
+<div class="box g" style="left:644px; top:366px; width:500px;text-align:center"><b class="mono">domain/entry-build.ts</b><small>buildRadioLogEntry() · stationFields() · table-driven spec</small></div>
+<div class="note" style="left:644px; top:468px; width:500px">And the save now takes a typed object,<br>not a JSON string.</div>
+
+<div class="foot"><span><b>The second copy is the signal</b> · the third is the bill</span><span class="tag">vashonsoftware.com</span></div>
+</body></html>

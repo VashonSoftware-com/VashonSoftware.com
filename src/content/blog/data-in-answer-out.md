@@ -2,6 +2,7 @@
 title: "Data in, answer out: what seven weeks of a pure domain layer bought"
 description: "In October, RangerTrak's business rules moved into a framework-free folder that the build polices. Seven weeks later it holds 65 files, 97% line coverage and the app's hardest rules. What paid off, what it cost, and the one thing it didn't fix."
 pubDate: 2026-12-29
+image: /images/blog/data-in-answer-out.png
 tags: ["architecture", "angular", "testing", "rangertrak"]
 series: { name: "Architecture by the numbers", part: 2 }
 ---

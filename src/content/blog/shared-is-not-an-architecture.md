@@ -2,6 +2,7 @@
 title: '"Shared" is not an architecture'
 description: "A catch-all folder depended on by 18 of 21 areas, two barrels that hid a 26-file import circle, folders that import each other both ways, and the data model filed under services. How RangerTrak turned its layers into a CI check that lists every known exception and fails when the list could shrink."
 pubDate: 2027-01-12
+image: /images/blog/shared-is-not-an-architecture.png
 tags: ["architecture", "angular", "ci", "rangertrak"]
 series: { name: "Architecture by the numbers", part: 4 }
 ---

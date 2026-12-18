@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  .abs, .box { position: absolute; }
+  .colhead { position: absolute; font-size: 20px; font-weight: 700; }
+  .bad { color: var(--red); } .good { color: var(--green); }
+  .note { position: absolute; font-size: 17px; color: var(--muted); }
+</style></head><body>
+<div class="kicker">Architecture by the numbers <span class="dot">•</span> RangerTrak <span class="dot">•</span> Part 5</div>
+<h1>God components: <em>why not split them yet</em></h1>
+<div class="colhead" style="left:56px; top:182px">The three heavy components</div>
+<div class="colhead" style="left:644px; top:182px">Map component: a split regrows</div>
+<div class="box r" style="left:56px; top:226px; width:500px;display:flex; justify-content:space-between"><span><b>Radio Log</b><small>24 injected · four jobs</small></span><span style="font-size:24px; font-weight:700; text-align:right">1,225<small>code lines</small></span></div>
+<div class="box a" style="left:56px; top:318px; width:500px;display:flex; justify-content:space-between"><span><b>Entry</b><small>20 injected</small></span><span style="font-size:24px; font-weight:700; text-align:right">975<small>code lines</small></span></div>
+<div class="box a" style="left:56px; top:410px; width:500px;display:flex; justify-content:space-between"><span><b>Rangers</b><small>14 injected</small></span><span style="font-size:24px; font-weight:700; text-align:right">854<small>code lines</small></span></div>
+<div class="abs" style="left:656px; top:250px; width:68px; height:250px; background:var(--red); border-radius:6px 6px 0 0"></div>
+<div class="abs" style="left:646px; top:225px; width:88px; text-align:center; font-size:17px; font-weight:700">2,864</div>
+<div class="abs" style="left:646px; top:508px; width:88px; text-align:center; font-size:15px; color:var(--muted)">Oct 1</div>
+<div class="abs" style="left:756px; top:381px; width:68px; height:119px; background:var(--green); border-radius:6px 6px 0 0"></div>
+<div class="abs" style="left:746px; top:356px; width:88px; text-align:center; font-size:17px; font-weight:700">1,365</div>
+<div class="abs" style="left:746px; top:508px; width:88px; text-align:center; font-size:15px; color:var(--muted)">split</div>
+<div class="abs" style="left:856px; top:368px; width:68px; height:132px; background:var(--amber); border-radius:6px 6px 0 0"></div>
+<div class="abs" style="left:846px; top:343px; width:88px; text-align:center; font-size:17px; font-weight:700">1,521</div>
+<div class="abs" style="left:846px; top:508px; width:88px; text-align:center; font-size:15px; color:var(--muted)">Oct 29</div>
+<div class="abs" style="left:956px; top:356px; width:68px; height:144px; background:var(--red); border-radius:6px 6px 0 0"></div>
+<div class="abs" style="left:946px; top:331px; width:88px; text-align:center; font-size:17px; font-weight:700">1,660</div>
+<div class="abs" style="left:946px; top:508px; width:88px; text-align:center; font-size:15px; color:var(--muted)">Nov 11</div>
+<div class="abs" style="left:1056px; top:368px; width:68px; height:132px; background:var(--amber); border-radius:6px 6px 0 0"></div>
+<div class="abs" style="left:1046px; top:343px; width:88px; text-align:center; font-size:17px; font-weight:700">1,521</div>
+<div class="abs" style="left:1046px; top:508px; width:88px; text-align:center; font-size:15px; color:var(--muted)">Nov 20</div>
+<div class="note" style="left:56px; top:530px">Lines of the whole file (map) and non-comment code lines (cards), as of 2026-11-20.</div>
+
+<div class="foot"><span><b>Before a release, fix what multiplies</b> · after it, fix what's merely big</span><span class="tag">vashonsoftware.com</span></div>
+</body></html>

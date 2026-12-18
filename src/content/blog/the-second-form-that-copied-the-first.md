@@ -2,6 +2,7 @@
 title: "The second form that copied the first"
 description: "RangerTrak's business rules were pure functions with 97% coverage. Then a second entry screen needed the same save step, and it was copied field by field, with a comment saying so. Why use cases need a home of their own, and the small fix: one pure function both screens call."
 pubDate: 2027-01-05
+image: /images/blog/the-second-form-that-copied-the-first.png
 tags: ["architecture", "angular", "refactoring", "rangertrak"]
 series: { name: "Architecture by the numbers", part: 3 }
 ---

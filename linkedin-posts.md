@@ -1,6 +1,6 @@
 # LinkedIn posts for the blog series
 
-**Written:** 2026-10-29 (Claude Opus 5.5) · **Status:** approved by John 2026-10-31 (Q-VS-12); C1 and A2 added 2026-10-31
+**Written:** 2026-10-29 (Claude Opus 5.5) · **Status:** approved by John 2026-10-31 (Q-VS-12); C1 and A2 added 2026-10-31; D1-D5 drafted 2026-12-18, awaiting John's approval
 **Schedule:** `D:\Projects\VashonSoftware.com\VashonSoftware.com\blog-cohosting.md` section 4c.
 
 **How to post** (from `D:\sys\john\docs\_Obsidian\JobSearch\Content Strategy\Content Strategy - Current State.md`, section 6):
@@ -319,6 +319,167 @@ Part 4 of a short series. Link in the first comment.
 The full post: https://vashonsoftware.com/blog/one-engine-two-front-doors/
 Try it: https://gedcomtools.com
 The code (open source, beta): https://github.com/VashonSoftware-com/gedcom-privacy-guard
+
+---
+
+## D1 · Tue 2026-12-22 · Measure the app instead of guessing
+
+⟳ 319 files, 55,218 lines, 0 cycles, 11 callers (as of 2026-11-20; checked against the repo 2026-12-18).
+
+**Body** (~250 words)
+
+"Do we need to separate the input forms from the business rules?"
+
+I asked that about my own app and couldn't answer from memory. I had opinions, and they came from whatever I had touched last week. So I measured.
+
+RangerTrak is an open-source, offline-first Angular app for emergency volunteers: 319 TypeScript files, 55,218 lines. About 120 lines of Node, with no dependencies, drew the import graph between folders and scored each one with Robert Martin's instability metric: near 0 means everyone leans on it, near 1 means it's free to change.
+
+The overall shape was good. Business rules scored 0.05, pages 1.00. No file-level import cycles.
+
+It also found two things I would never have looked for:
+• Folders that imported each other in both directions. Every single import was legal, so no cycle checker would flag it. They looked like layers in the file tree and weren't layers in the code.
+• The most important write in a logging app took a string. All 11 callers built an object, turned it into JSON, and the service parsed it back. Every test passed, so nobody looked.
+
+What the numbers couldn't do was see duplicated meaning. The biggest problem, two screens building the same record by hand, I found by reading the files the numbers sent me to.
+
+Let the numbers choose where to read, not what to conclude.
+
+This is part 1 of a five-part series. The script's method is in the post, link in the first comment.
+
+#SoftwareArchitecture #Angular #CodeQuality
+
+**First comment**
+
+The full post: https://vashonsoftware.com/blog/measuring-an-angular-app-instead-of-guessing/
+RangerTrak's code (AGPL): https://github.com/SteadyEOC/RangerTrak
+
+---
+
+## D2 · Tue 2026-12-29 · Data in, answer out
+
+⟳ 65 files, 97% line coverage, pages 46% (as of 2026-11-20).
+
+**Body** (~250 words)
+
+The best-tested part of my app isn't the part I tried hardest on. It's the part that was cheapest to test.
+
+Seven weeks after moving RangerTrak's business rules into a framework-free folder, that folder had 97% line coverage. The pages had 46%.
+
+The rule for the folder is short: data in, answer out. No Angular, no services, no storage, no DOM. A linter enforces it and blocks the deploy.
+
+A pure function needs no test bed and no fakes. You call it with a value and compare the answer. So the hard rules (merging field reports, migrating old records, assigning message numbers) are tested as tables that read like a specification. New features now start there without anyone asking.
+
+One example. When a volunteer changes teams mid-mission, should their earlier radio log entries show the new team? No. The log has to say what was true at the time, so the team is recorded when the entry is saved. That decision is a few lines of code, with its reason written beside it.
+
+What it didn't fix: the rules moved, but the step that uses them didn't. Gathering the inputs, applying the rules in order and calling save still lived inside a page component. That was fine while only one screen did it.
+
+Moving business rules out of components is half the job. The steps that apply them need a home too.
+
+Part 2 of the series. Link in the first comment.
+
+#SoftwareArchitecture #Angular #Testing
+
+**First comment**
+
+The full post: https://vashonsoftware.com/blog/data-in-answer-out/
+Part 1, on measuring first: https://vashonsoftware.com/blog/measuring-an-angular-app-instead-of-guessing/
+
+---
+
+## D3 · Tue 2027-01-05 · The second form that copied the first
+
+**Body** (~230 words)
+
+"It builds the same entry the full form builds."
+
+That was a code comment in my app, and it should have stopped me.
+
+RangerTrak gained quicker entry layouts for radio operators who want one line per call. The new save service reused every business rule there was. But putting those rules together into one record had no name and no file. It lived inside a component, and the only way to get something out of a component is to copy it.
+
+So one block of code existed twice, character for character. Within a day the two copies were already reaching the default status by different routes. Two more layouts were on the roadmap, so there would soon have been four.
+
+The fix needed no new framework and no "application layer" full of interfaces: one file of small pure functions that both screens call. No existing test needed editing.
+
+What I took from it:
+• Shared rules aren't enough. If the step that applies them has no name, it gets copied.
+• A comment that says "same as X" is a refactoring request.
+• The second copy is the signal. The third is the bill.
+
+And look at the screen. A "no location" marker was showing to users as a real place, latitude −1, longitude −1. Every test had passed.
+
+Part 3 of the series. Link in the first comment.
+
+#SoftwareArchitecture #Angular #Refactoring
+
+**First comment**
+
+The full post: https://vashonsoftware.com/blog/the-second-form-that-copied-the-first/
+RangerTrak's code (AGPL): https://github.com/SteadyEOC/RangerTrak
+
+---
+
+## D4 · Tue 2027-01-12 · "Shared" is not an architecture
+
+⟳ 11 known exceptions (still 11 on 2026-12-18); 18 of 21 areas, 26-file circle (2026-11).
+
+**Body** (~230 words)
+
+Every Angular app I've worked on has a shared/ folder, and in every one it started as a good idea.
+
+But "shared" names who uses something, not what it is.
+
+In RangerTrak, one shared services folder held 38 services, the core state, the data model and the demo data. 18 of the app's 21 areas depended on it. Two barrel files (one import line instead of five!) hid a 26-file import circle until a change of test runner broke eight test files.
+
+The fix for the circle was dull: import each name from its own file. The useful part was what came after.
+
+The layers are now a table in a small script that runs before every deploy. Every folder has a layer, imports must point down, and a new folder with no layer fails.
+
+On its first run it found a wrong-way import that my own review had missed.
+
+There were 11 such imports I couldn't fix that day. They aren't ignored. Each is listed by file with a reason. A new one fails the build, and so does a listed one that someone has since fixed, until its line is deleted. The exception list can only shrink.
+
+If you have known architecture debt, try that: grandfather it file by file, not rule by rule.
+
+Part 4 of the series. Link in the first comment.
+
+#SoftwareArchitecture #Angular #TechnicalDebt
+
+**First comment**
+
+The full post: https://vashonsoftware.com/blog/shared-is-not-an-architecture/
+RangerTrak's code (AGPL): https://github.com/SteadyEOC/RangerTrak
+
+---
+
+## D5 · Tue 2027-01-19 · God components, and why not yet
+
+⟳ 1,225 code lines, 24 injected; map 2,864 → 1,365 → 1,521. **Check first:** the post says testers are
+about to hand-test the release. If RangerTrak 1.0 has shipped by 01-19, reword that and this body.
+
+**Body** (~220 words)
+
+One component in my app injects 24 dependencies. I'm not splitting it yet.
+
+RangerTrak has three heavy screens, and they are the three that people use most during an incident. The heaviest does four jobs: configures a grid, merges field reports, runs shift hand-over, and decides what prints. No single job needs 24 dependencies. Together they do.
+
+I have split a component before. The map went from 2,864 lines to 1,365. Six weeks later it was 1,521, because new features went where the map was. A split without a size budget is a one-time cut.
+
+So why wait? The release is close, and testers will be working in exactly those three screens. Moving code there risks a scribe who can't log a call, for little payoff today: a big component doesn't get worse by sitting still.
+
+Something that multiplies does. The duplicated save step from part 3 would have been copied again, so I fixed it the day it was found.
+
+The rule I settled on: before a release, fix what multiplies. After it, fix what's merely big.
+
+And when a new feature needs a piece of a big component somewhere else, take it then. That's when the seam is real.
+
+Last part of the series. Link in the first comment.
+
+#SoftwareArchitecture #Angular #Refactoring
+
+**First comment**
+
+The full post: https://vashonsoftware.com/blog/god-components-in-a-field-app/
+Part 1, where the series starts: https://vashonsoftware.com/blog/measuring-an-angular-app-instead-of-guessing/
 
 ---
 

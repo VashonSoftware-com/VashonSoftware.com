@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  .abs, .box { position: absolute; }
+  .colhead { position: absolute; font-size: 20px; font-weight: 700; }
+  .bad { color: var(--red); } .good { color: var(--green); }
+  .note { position: absolute; font-size: 17px; color: var(--muted); }
+</style></head><body>
+<div class="kicker">Architecture by the numbers <span class="dot">•</span> RangerTrak <span class="dot">•</span> Part 4</div>
+<h1>"Shared" is <em>not an architecture</em></h1>
+<div class="box " style="left:56px; top:178px; width:660px; height:43px;padding:8px 16px; display:flex; font-size:18px"><span class="mono" style="width:170px">7  app</span><span style="color:var(--muted)">the shell</span></div>
+<div class="box " style="left:56px; top:227px; width:660px; height:43px;padding:8px 16px; display:flex; font-size:18px"><span class="mono" style="width:170px">6  pages</span><span style="color:var(--muted)">entry, map, mission, radio log, roster</span></div>
+<div class="box " style="left:56px; top:276px; width:660px; height:43px;padding:8px 16px; display:flex; font-size:18px"><span class="mono" style="width:170px">5  engines</span><span style="color:var(--muted)">Leaflet map engine</span></div>
+<div class="box " style="left:56px; top:325px; width:660px; height:43px;padding:8px 16px; display:flex; font-size:18px"><span class="mono" style="width:170px">4  ui</span><span style="color:var(--muted)">widgets, attachments, help, map-core</span></div>
+<div class="box b" style="left:56px; top:374px; width:660px; height:43px;padding:8px 16px; display:flex; font-size:18px"><span class="mono" style="width:170px">3  services</span><span style="color:var(--muted)">app state</span></div>
+<div class="box " style="left:56px; top:423px; width:660px; height:43px;padding:8px 16px; display:flex; font-size:18px"><span class="mono" style="width:170px">2  infra</span><span style="color:var(--muted)">storage, export, mapping</span></div>
+<div class="box " style="left:56px; top:472px; width:660px; height:43px;padding:8px 16px; display:flex; font-size:18px"><span class="mono" style="width:170px">1  util</span><span style="color:var(--muted)">helpers, crypto</span></div>
+<div class="box g" style="left:56px; top:521px; width:660px; height:43px;padding:8px 16px; display:flex; font-size:18px"><span class="mono" style="width:170px">0  domain</span><span style="color:var(--muted)">business rules and the model</span></div>
+<svg class="wires" width="1200" height="630"><path d="M750 190 L750 546" stroke="#17572b" stroke-width="4" fill="none"/><path d="M740 544 h20 l-10 20z" fill="#17572b"/></svg>
+<div class="abs good" style="left:772px; top:178px; font-size:20px; font-weight:700">Imports point down, or the build fails</div>
+<div class="box a" style="left:772px; top:240px; width:372px;">11 known exceptions<small>listed by file, each with a reason;<br>a stale entry fails too</small></div>
+<div class="box r" style="left:772px; top:352px; width:372px;">A 26-file import circle<small>hidden by two barrel files until a<br>test runner change exposed it</small></div>
+<div class="box" style="left:772px; top:464px; width:372px;"><span class="mono">npm run check:layers</span><small>about 140 lines of Node</small></div>
+
+<div class="foot"><span><b>Known debt becomes a list that can only shrink</b></span><span class="tag">vashonsoftware.com</span></div>
+</body></html>

@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  .abs, .box { position: absolute; }
+  .colhead { position: absolute; font-size: 20px; font-weight: 700; }
+  .bad { color: var(--red); } .good { color: var(--green); }
+  .note { position: absolute; font-size: 17px; color: var(--muted); }
+</style></head><body>
+<div class="kicker">Architecture by the numbers <span class="dot">•</span> RangerTrak <span class="dot">•</span> Part 2</div>
+<h1>Data in, answer out: <em>what a pure layer bought</em></h1>
+<div class="colhead" style="left:56px; top:182px">Line coverage by layer</div>
+<div class="abs" style="left:56px; top:232px; width:230px; font-size:18px">domain (business rules)</div>
+<div class="abs" style="left:296px; top:226px; width:417px; height:34px; background:var(--green); border-radius:6px"></div>
+<div class="abs" style="left:725px; top:231px; width:70px; font-size:19px; font-weight:700">97%</div>
+<div class="abs" style="left:56px; top:284px; width:230px; font-size:18px">infrastructure</div>
+<div class="abs" style="left:296px; top:278px; width:348px; height:34px; background:var(--line); border-radius:6px"></div>
+<div class="abs" style="left:656px; top:283px; width:70px; font-size:19px; font-weight:700">81%</div>
+<div class="abs" style="left:56px; top:336px; width:230px; font-size:18px">services</div>
+<div class="abs" style="left:296px; top:330px; width:326px; height:34px; background:var(--line); border-radius:6px"></div>
+<div class="abs" style="left:634px; top:335px; width:70px; font-size:19px; font-weight:700">76%</div>
+<div class="abs" style="left:56px; top:388px; width:230px; font-size:18px">UI widgets</div>
+<div class="abs" style="left:296px; top:382px; width:292px; height:34px; background:var(--line); border-radius:6px"></div>
+<div class="abs" style="left:600px; top:387px; width:70px; font-size:19px; font-weight:700">68%</div>
+<div class="abs" style="left:56px; top:440px; width:230px; font-size:18px">map engines</div>
+<div class="abs" style="left:296px; top:434px; width:197px; height:34px; background:var(--line); border-radius:6px"></div>
+<div class="abs" style="left:505px; top:439px; width:70px; font-size:19px; font-weight:700">46%</div>
+<div class="abs" style="left:56px; top:492px; width:230px; font-size:18px">pages</div>
+<div class="abs" style="left:296px; top:486px; width:197px; height:34px; background:var(--line); border-radius:6px"></div>
+<div class="abs" style="left:505px; top:491px; width:70px; font-size:19px; font-weight:700">46%</div>
+<div class="box g" style="left:832px; top:226px; width:312px;">Data in, answer out<small>no Angular, no storage, no DOM;<br>the linter gates the deploy</small></div>
+<div class="box" style="left:832px; top:338px; width:312px;">65 files, 86% with a spec<small>5,713 lines of code</small></div>
+<div class="box r" style="left:832px; top:432px; width:312px;">The gap it left<small>the step that applies the rules<br>still lived in a component</small></div>
+
+<div class="foot"><span><b>Cheap tests get written</b> · a pure function needs no test bed and no fakes</span><span class="tag">vashonsoftware.com</span></div>
+</body></html>

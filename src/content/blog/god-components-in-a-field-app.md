@@ -2,6 +2,7 @@
 title: "God components in a field app, and why we're not splitting them yet"
 description: "RangerTrak's Radio Log component injects 24 dependencies and does four jobs. The map component was split from 2,864 lines to 1,365 in October, regrew, and shrank again. What a component split actually needs to stick, and why the big ones wait until after 1.0."
 pubDate: 2027-01-19
+image: /images/blog/god-components-in-a-field-app.png
 tags: ["architecture", "angular", "refactoring", "rangertrak"]
 series: { name: "Architecture by the numbers", part: 5 }
 ---

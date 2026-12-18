@@ -2,6 +2,7 @@
 title: "Measuring a 55,000-line Angular app instead of guessing"
 description: "One 120-line script, an import graph and Robert Martin's instability metric answered an architecture question that would otherwise have been argued from memory. What the numbers showed about RangerTrak, and what they can't tell you."
 pubDate: 2026-12-22
+image: /images/blog/measuring-an-angular-app-instead-of-guessing.png
 tags: ["architecture", "angular", "metrics", "rangertrak"]
 series: { name: "Architecture by the numbers", part: 1 }
 ---

@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  .abs, .box { position: absolute; }
+  .colhead { position: absolute; font-size: 20px; font-weight: 700; }
+  .bad { color: var(--red); } .good { color: var(--green); }
+  .note { position: absolute; font-size: 17px; color: var(--muted); }
+</style></head><body>
+<div class="kicker">Architecture by the numbers <span class="dot">•</span> RangerTrak <span class="dot">•</span> Part 1</div>
+<h1>Measure the app <em>instead of guessing</em></h1>
+<div class="colhead" style="left:56px; top:182px">Instability, I = Ce / (Ca + Ce)</div>
+<div class="abs mono" style="left:56px; top:237px; width:270px; font-size:17px">domain</div>
+<div class="abs" style="left:336px; top:228px; width:21px; height:40px; background:var(--green); border-radius:6px"></div>
+<div class="abs" style="left:369px; top:236px; width:60px; font-size:19px; font-weight:700">0.05</div>
+<div class="abs mono" style="left:56px; top:299px; width:270px; font-size:17px">shared/services</div>
+<div class="abs" style="left:336px; top:290px; width:120px; height:40px; background:var(--green); border-radius:6px"></div>
+<div class="abs" style="left:468px; top:298px; width:60px; font-size:19px; font-weight:700">0.28</div>
+<div class="abs mono" style="left:56px; top:361px; width:270px; font-size:17px">shared/storage</div>
+<div class="abs" style="left:336px; top:352px; width:172px; height:40px; background:var(--green); border-radius:6px"></div>
+<div class="abs" style="left:520px; top:360px; width:60px; font-size:19px; font-weight:700">0.40</div>
+<div class="abs mono" style="left:56px; top:423px; width:270px; font-size:17px">entry</div>
+<div class="abs" style="left:336px; top:414px; width:382px; height:40px; background:var(--amber); border-radius:6px"></div>
+<div class="abs" style="left:730px; top:422px; width:60px; font-size:19px; font-weight:700">0.89</div>
+<div class="abs mono" style="left:56px; top:485px; width:270px; font-size:17px">radio-log, rangers, mission</div>
+<div class="abs" style="left:336px; top:476px; width:430px; height:40px; background:var(--amber); border-radius:6px"></div>
+<div class="abs" style="left:778px; top:484px; width:60px; font-size:19px; font-weight:700">1.00</div>
+<div class="box" style="left:872px; top:228px; width:272px;">319 files<small>55,218 lines · 92 components</small></div>
+<div class="box g" style="left:872px; top:324px; width:272px;">0 import cycles<small>rules at the bottom, pages on top</small></div>
+<div class="box r" style="left:872px; top:420px; width:272px;">Folders importing each other<small>which no cycle checker flags</small></div>
+<div class="note" style="left:56px; top:546px">Stable things at the bottom (near 0), free-to-change pages at the top (near 1).</div>
+<div class="foot"><span><b>One 120-line script</b> · an import graph and Robert Martin's instability metric</span><span class="tag">vashonsoftware.com</span></div>
+</body></html>
